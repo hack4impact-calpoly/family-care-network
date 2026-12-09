@@ -1,6 +1,6 @@
 # Template Features
 
-This template uses Next.js version 16.4.3. The following lists what is configured and included:
+This template uses Next.js version 16.5.1. The following lists what is configured and included:
 
 1. App Router with the `src/app` folder.
 2. Basic project file structure. See [getting-started.md](./getting-started.md).
@@ -10,10 +10,10 @@ This template uses Next.js version 16.4.3. The following lists what is configure
 6. Prettier formatting with a 120-character preferred line width.
 7. Import aliasing using `@/*` for files inside `src`.
 8. Template documentation to customize for your project.
-9. Two branches, `develop` and `main`, if you select **Include all branches** when creating your repository.
+9. One branch, `main`. All pull requests target `main`.
 10. Issue and pull request templates in the `.github` folder.
 11. Pre-commit linting and formatting with Husky and lint-staged.
-12. Continuous integration with GitHub Actions using Node.js 22 and 24, including linting, production builds, and dependency audits for high and critical vulnerabilities.
+12. Continuous integration with GitHub Actions using Node.js 22 and 24, including production builds, tests, and dependency audits for high and critical vulnerabilities.
 
 Repository security settings, branch rules, and project secrets must be configured separately for each new project.
 

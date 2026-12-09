@@ -1,6 +1,6 @@
 ## Developer: {Full Name}
 
-Closes #{ISSUE NUMBER HERE}
+Jira ticket: FCN-{TICKET NUMBER HERE}
 
 ### Pull Request Summary
 
