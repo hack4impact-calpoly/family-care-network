@@ -1,6 +1,6 @@
 # Family Care Network
 
-{One sentence description of the project}
+A reporting tool that helps Family Care Network track staff productivity across its programs.
 
 ## Table of Contents
 
@@ -13,7 +13,7 @@
 
 ### Purpose
 
-{Short paragraph description of the non-profit mission and the purpose of this project. Who will this project help, why is it necessary. Impact of the project.}
+Family Care Network (FCN) is a nonprofit in San Luis Obispo County. It runs programs in behavioral health, foster care and housing support. Today, FCN staff build a staff productivity report by hand in spreadsheets every week and every month. This project automates that report. It combines FCN's existing data exports, matches each staff member across them, and lists anyone it cannot match. The goal is to save staff time and give leadership a report they can trust.
 
 ### Team
 
