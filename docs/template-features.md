@@ -1,6 +1,6 @@
 # Template Features
 
-This template uses Next.js version 16.4.3. The following lists what is configured and included:
+This template uses Next.js version 16.5.1. The following lists what is configured and included:
 
 1. App Router with the `src/app` folder.
 2. Basic project file structure. See [getting-started.md](./getting-started.md).
