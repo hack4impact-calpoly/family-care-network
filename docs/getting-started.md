@@ -28,7 +28,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 1. Set up a MongoDB cluster and create a .env with the URI
 2. Edit the "One time setup" section above as needed, then execute those steps
-3. Turn on branch protections for main and develop branches
+3. Turn on branch protections for the main branch
    1. Visit your repo on [github.com](https://github.com)
    2. Click the Settings button on the top bar
    3. Click the Rulesets tab on the left sidebar
@@ -46,7 +46,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 - `npm run lint:fix`: make sure Prettier and ESLint pass and try to automatically fix all issues (some ESLint issues must be resolved manually)
 - `git stash`: Temporarily remove all local changes to a branch and save them. Good when you need to hop to another branch without committing your current code.
 - `git stash apply`: Reapply most recent git stash.
-- `git merge orgin/master`: Pull all changes from the main branch to yours, good for resolving merge conflicts.
+- `git merge origin/main`: Pull all changes from the main branch to yours, good for resolving merge conflicts. Run `git fetch` first.
 
 ## Project Structure
 

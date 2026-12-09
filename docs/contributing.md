@@ -23,7 +23,7 @@ When interacting with Git/GitHub, feel free to use the command line, VSCode exte
 ## Making Pull Requests
 
 1. Go to the Pull Requests tab on [github.com](https://github.com/)
-2. Find your PR, fill out the PR template
+2. Find your PR, make sure the base branch is `main`, and fill out the PR template
 3. (If applicable, provide a screenshot of your work in the comment area)
 4. Link your PR to the corresponding **Issue**
 5. Request a reviewer to check your code
