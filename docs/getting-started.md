@@ -13,7 +13,17 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 1. Clone this repository `git clone <repo-url>`
 2. Run `npm i` at the root of the repository
-3. Create a .env file and retrieve secrets from your tech lead
+3. Set up your local MongoDB database
+   - Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+   - Open Docker Desktop and make sure it is running.
+   - Run `docker compose up -d` at the root of the repository.
+   - Copy `.env.example` to `.env.local`.
+   - Verify that `.env.local` contains:
+     `MONGO_URI=mongodb://127.0.0.1:27017/fcn`
+   - Run `docker compose ps` to verify that MongoDB is running.
+   - Each developer has their own local database. No shared MongoDB account is required.
+   - Only use synthetic data. Never import real FCN exports into the local database.
+   - Never commit `.env.local` or database credentials.
 4. Install IDE Extensions
    - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
    - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
@@ -26,7 +36,10 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for Tech Leads
 
-1. Set up a MongoDB cluster and create a .env with the URI
+1. Local MongoDB is managed through Docker Compose.
+   Verify that `.env.example` contains the local MongoDB URI
+   and that developers have copied it to `.env.local`.
+   A shared MongoDB cluster is not required for local development.
 2. Edit the "One time setup" section above as needed, then execute those steps
 3. Turn on branch protections for the main branch
    1. Visit your repo on [github.com](https://github.com)
@@ -42,6 +55,10 @@ Welcome to the getting started page! Here is all you need to know to get this re
 ## Helpful commands
 
 - `npm run dev`: Start your local development environment at [http://localhost:3000](http://localhost:3000)
+- `docker compose up -d`: Start the local MongoDB container.
+- `docker compose ps`: Check the status of the MongoDB container.
+- `docker compose stop`: Stop MongoDB while preserving database data.
+- `docker compose logs mongodb`: View MongoDB container logs.
 - `npm run lint`: make sure Prettier and ESLint pass
 - `npm run lint:fix`: make sure Prettier and ESLint pass and try to automatically fix all issues (some ESLint issues must be resolved manually)
 - `git stash`: Temporarily remove all local changes to a branch and save them. Good when you need to hop to another branch without committing your current code.
@@ -60,6 +77,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
     - [**/\***](/src/app/) App router routes for pages
     - [**styles**](/src/app/styles) All CSS files
   - [**database**](/src/database) MongoDB schemas and related files
+- [**docker-compose.yml**](/docker-compose.yml) Configuration for local MongoDB and its persistent named Docker volume.
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
